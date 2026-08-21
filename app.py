@@ -1,7 +1,9 @@
 from flask import Flask,render_template,request
 import requests
-
-api_key = "b604ad3855e14aff0aea598deae2ef85"
+import os
+from dotenv import load_dotenv
+load_dotenv()
+api_key =os.getenv("API_key")
 
 url ="http://data.fixer.io/api/latest?access_key="+api_key
 
